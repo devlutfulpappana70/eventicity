@@ -1,0 +1,24 @@
+{
+    "exclude": {
+        "files": [
+            "skin.jpg",
+            "skin-setup.php",
+            "skin-demo-importer.php",
+            "css/__custom.css",
+            "theme-specific/trx_addons-layouts.php",
+            "templates/content-404.php",
+            "skin-upgrade-style.css",
+            "skin-upgrade-style.scss",
+            "skin-upgrade-style.css.map",
+            "without-shadow-upgrade-style.css",
+            "without-shadow-upgrade-style.scss",
+            "without-shadow-upgrade-style.css.map",
+            "images/realistic-coffee-cup-with-top-view.png"
+        ],
+        "folders": [
+            "theme-specific/theme-about",
+            "languages",
+            "css/font-icons"
+        ]
+    }
+}
